@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Simple Calculator</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- Main calculator container -->
+ <div class="calculator">
+   <!-- Display panel for previous expression and current input -->
+   <div class="display">
+     <div id="prevOperand" class="prev">&nbsp;</div>
+     <div id="currentOperand" class="current">0</div>
+   </div>
+
+
+   <!-- Grid layout containing all interaction keys -->
+   <div class="keys">
+     <!-- Top function row -->
+     <button data-action="clear" class="clear">AC</button>
+     <button data-action="negate" class="muted">+/-</button>
+     <button data-action="percent" class="muted">%</button>
+     <button data-action="operator" data-value="÷" class="op">÷</button>
+
+
+     <!-- Number keypad row 1 -->
+     <button data-action="number" data-value="7">7</button>
+     <button data-action="number" data-value="8">8</button>
+     <button data-action="number" data-value="9">9</button>
+     <button data-action="operator" data-value="×" class="op">×</button>
+
+
+     <!-- Number keypad row 2 -->
+     <button data-action="number" data-value="4">4</button>
+     <button data-action="number" data-value="5">5</button>
+     <button data-action="number" data-value="6">6</button>
+     <button data-action="operator" data-value="−" class="op">−</button>
+
+
+     <!-- Number keypad row 3 -->
+     <button data-action="number" data-value="1">1</button>
+     <button data-action="number" data-value="2">2</button>
+     <button data-action="number" data-value="3">3</button>
+     <button data-action="operator" data-value="+" class="op">+</button>
+
+
+     <!-- Bottom row -->
+     <button data-action="number" data-value="0" class="span-2">0</button>
+     <button data-action="decimal" data-value=".">.</button>
+     <button data-action="equals" class="equals">=</button>
+   </div>
+ </div>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
